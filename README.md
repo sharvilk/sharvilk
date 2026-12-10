@@ -11,8 +11,8 @@ ownership.
 
 - CloudBitmaps: an open-source library for compressed bitmaps on object storage (S3, GCS, Azure).
   [GitHub](https://github.com/cloudbitmaps/cloudbitmaps) · [npm](https://www.npmjs.com/package/@cloudbitmaps/core)
-- agents: Claude Code skills for running AI agents on long work: pre-build review, checkpoints, work loops and to-do
-  recovery. [GitHub](https://github.com/sharvilk/agents)
+- agents: Claude Code skills for running AI agents on long work: pre-build review, pull request review, checkpoints,
+  work loops and to-do recovery. [GitHub](https://github.com/sharvilk/agents)
 - babystack: real MySQL, fresh every run, for tests and local AI agents.
   [GitHub](https://github.com/babystack/babystack) · [npm](https://www.npmjs.com/package/babystack)
 - onadiet: shrinks PDFs and images under a size limit, locally.
