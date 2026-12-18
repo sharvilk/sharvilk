@@ -1,6 +1,6 @@
 # Sharvil Kadam
 
-**Backend Engineering Lead / Engineering Manager — Los Angeles, CA**
+**Backend Engineering & AI Agents — Los Angeles, CA**
 
 As a backend engineering leader, I build reliable backend systems, event-driven infrastructure, and production
 platforms, and lead the engineers who run them. Language is no longer the limit: I pick up any stack quickly with AI
